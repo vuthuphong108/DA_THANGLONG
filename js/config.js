@@ -6,7 +6,7 @@ window.CONFIG = {
   APP_ID: 'thpt_thanglong',
 
   // URL Web App của Google Apps Script (server/Code.gs) sau khi Deploy
-  API_URL: 'https://script.google.com/macros/s/XXXX/exec',
+  API_URL: 'https://script.google.com/macros/s/AKfycbzB5EhmUBvkWq0-twWik_T5TGblzKoPfGnVbs5OCTQ7PpGz6rpmN09bCLjnF1obDa5Wbw/exec',
 
   // ---- Mô hình nhận dạng (TF.js graph model, FARNet) ----
   MODEL_URL: 'models/fer/model.json',   // kèm group1-shard1of3.bin ... shard3of3.bin cùng thư mục
